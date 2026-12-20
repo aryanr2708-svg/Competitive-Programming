@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/aryanr2708-svg/Competitive-Programming/tree/master/0169-majority-element) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aryanr2708-svg/Competitive-Programming/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aryanr2708-svg/Competitive-Programming/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0485-max-consecutive-ones](https://github.com/aryanr2708-svg/Competitive-Programming/tree/master/0485-max-consecutive-ones) |
 | [0835-image-overlap](https://github.com/aryanr2708-svg/Competitive-Programming/tree/master/0835-image-overlap) |
 | [1254-number-of-closed-islands](https://github.com/aryanr2708-svg/Competitive-Programming/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/aryanr2708-svg/Competitive-Programming/tree/master/1267-count-servers-that-communicate) |
