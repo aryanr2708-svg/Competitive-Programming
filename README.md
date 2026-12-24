@@ -128,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/aryanr2708-svg/Competitive-Programming/tree/master/0069-sqrtx) |
 | [0168-excel-sheet-column-title](https://github.com/aryanr2708-svg/Competitive-Programming/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/aryanr2708-svg/Competitive-Programming/tree/master/0171-excel-sheet-column-number) |
+| [0319-bulb-switcher](https://github.com/aryanr2708-svg/Competitive-Programming/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aryanr2708-svg/Competitive-Programming/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aryanr2708-svg/Competitive-Programming/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0836-rectangle-overlap](https://github.com/aryanr2708-svg/Competitive-Programming/tree/master/0836-rectangle-overlap) |
@@ -680,4 +681,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2076-process-restricted-friend-requests](https://github.com/aryanr2708-svg/Competitive-Programming/tree/master/2076-process-restricted-friend-requests) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/aryanr2708-svg/Competitive-Programming/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
